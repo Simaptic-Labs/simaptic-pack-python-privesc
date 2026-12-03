@@ -38,10 +38,6 @@ min_language_version: '2.6'
 comments:
   - Inspired by OS X Incident Response by Jason Bradley
 options:
-  - name: Agent
-    description: Agent to execute module on.
-    required: true
-    value: ''
   - name: Listener
     description: Listener to use.
     required: true

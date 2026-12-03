@@ -27,9 +27,5 @@ language: python
 min_language_version: '3'
 comments:
   - 'https://github.com/sleventyeleven/linuxprivchecker'
-options:
-  - name: Agent
-    description: Agent to run on.
-    required: true
-    value: ''
+options: []
 script_path: 'python/privesc/linuxprivchecker.py'

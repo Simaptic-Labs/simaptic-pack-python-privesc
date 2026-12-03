@@ -38,10 +38,6 @@ comments:
   - https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/osx/local/dyld_print_to_file_root.rb
   - http://www.sektioneins.com/en/blog/15-07-07-dyld_print_to_file_lpe.html
 options:
-  - name: Agent
-    description: Agent used to Privesc from
-    required: true
-    value: ''
   - name: FileName
     description: The filename to use when the temporary file is dropped to disk.
     required: true

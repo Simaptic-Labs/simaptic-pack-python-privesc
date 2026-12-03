@@ -42,10 +42,6 @@ min_language_version: '2.6'
 comments:
   - 'For full comments and code: http://pentestmonkey.net/tools/audit/unix-privesc-check'
 options:
-  - name: Agent
-    description: Agent to run on.
-    required: true
-    value: ''
   - name: PrivSetting
     description: Setting to run unix-privesc-check with (standard or detailed).
     required: true
