@@ -1,4 +1,4 @@
-# empire-pack-python-privesc
+# simaptic-pack-python-privesc
 
 Python privilege escalation modules
 
