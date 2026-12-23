@@ -971,7 +971,7 @@ script: |-
     mount | while read LINE
     do
       DEVICE=`echo "$LINE" | awk '{print($1)}'`
-      FS=`echo "$LINE" | awk '{print)$5)}'`
+      FS=`echo "$LINE" | awk '{print($5)}'`
       if [ "$FS" = "ext2" ] || [ "$FS" = "ext3" ] ||[  "$FS" = "reiserfs" ]; then
         echo "Checking device $DEVICE"
         check_perms "$DEVICE is a mounted file system." $DEVICE root
